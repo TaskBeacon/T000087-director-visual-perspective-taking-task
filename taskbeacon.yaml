@@ -1,0 +1,23 @@
+id: T000087
+slug: director-visual-perspective-taking-task
+title: Director Visual Perspective-Taking Task
+variant: baseline
+acquisition: behavior
+maturity: draft
+version:
+  release_tag: v0.1.0
+language: English
+cognitive_domain:
+  - social-cognition
+  - visual-perspective-taking
+  - referential-communication
+contracts:
+  taps: v0.2.0
+runtime:
+  profile: psyflow
+evidence:
+  - https://doi.org/10.1111/1467-9280.00211
+  - https://doi.org/10.1080/17470210903281582
+  - https://doi.org/10.1016/j.neuroimage.2010.05.056
+maintainer:
+  - TaskBeacon

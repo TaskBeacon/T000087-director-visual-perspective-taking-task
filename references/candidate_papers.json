@@ -1,0 +1,2397 @@
+[
+  {
+    "id": "W2067404301",
+    "title": "The qualitative content analysis process",
+    "authors": [
+      "Satu Elo",
+      "Helvi Kyng\u00e4s"
+    ],
+    "year": 2008,
+    "journal": "Journal of Advanced Nursing",
+    "doi_or_url": "https://doi.org/10.1111/j.1365-2648.2007.04569.x",
+    "citation_count": 22533,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2115609473",
+    "title": "The World Mental Health (WMH) Survey Initiative version of the World Health Organization (WHO) Composite International Diagnostic Interview (CIDI)",
+    "authors": [
+      "Ronald C. Kessler",
+      "T. Bedirhan \u00dcst\u00fcn"
+    ],
+    "year": 2004,
+    "journal": "International Journal of Methods in Psychiatric Research",
+    "doi_or_url": "https://doi.org/10.1002/mpr.168",
+    "citation_count": 4821,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2894993577",
+    "title": "Management of Hyperglycemia in Type 2 Diabetes, 2018. A Consensus Report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+    "authors": [
+      "Melanie J. Davies",
+      "David A. D\u2019Alessio",
+      "Judith Fradkin",
+      "Walter N. Kernan",
+      "Chantal Mathieu",
+      "Geltrude Mingrone",
+      "Peter Rossing",
+      "\u0391\u03c0\u03cc\u03c3\u03c4\u03bf\u03bb\u03bf\u03c2 \u03a4\u03c3\u03ac\u03c0\u03b1\u03c2",
+      "Deborah J. Wexler",
+      "John B. Buse"
+    ],
+    "year": 2018,
+    "journal": "Diabetes Care",
+    "doi_or_url": "https://doi.org/10.2337/dci18-0033",
+    "citation_count": 3531,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2968810373",
+    "title": "Wireless Communications Through Reconfigurable Intelligent Surfaces",
+    "authors": [
+      "Ertu\u011frul Ba\u015far",
+      "Marco Di Renzo",
+      "Julien de Rosny",
+      "M\u00e9rouane Debbah",
+      "Mohamed\u2010Slim Alouini",
+      "Rui Zhang"
+    ],
+    "year": 2019,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2019.2935192",
+    "citation_count": 3389,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2084046180",
+    "title": "Lexicon-Based Methods for Sentiment Analysis",
+    "authors": [
+      "Maite Taboada",
+      "Julian Brooke",
+      "Milan Tofiloski",
+      "Kimberly Voll",
+      "Manfred Stede"
+    ],
+    "year": 2011,
+    "journal": "Computational Linguistics",
+    "doi_or_url": "https://doi.org/10.1162/coli_a_00049",
+    "citation_count": 3273,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2398139753",
+    "title": "2016 Guidelines of the American Society of Mammalogists for the use of wild mammals in research and education:",
+    "authors": [
+      "Robert S. Sikes"
+    ],
+    "year": 2016,
+    "journal": "Journal of Mammalogy",
+    "doi_or_url": "https://doi.org/10.1093/jmammal/gyw078",
+    "citation_count": 3208,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4324309277",
+    "title": "2023 Alzheimer's disease facts and figures",
+    "authors": [],
+    "year": 2023,
+    "journal": "Alzheimer s & Dementia",
+    "doi_or_url": "https://doi.org/10.1002/alz.13016",
+    "citation_count": 3167,
+    "is_high_impact": false,
+    "open_access": false,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2904649625",
+    "title": "Building dynamic capabilities for digital transformation: An ongoing process of strategic renewal",
+    "authors": [
+      "Karl Warner",
+      "Maximilian W\u00e4ger"
+    ],
+    "year": 2018,
+    "journal": "Long Range Planning",
+    "doi_or_url": "https://doi.org/10.1016/j.lrp.2018.12.001",
+    "citation_count": 3107,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2982936646",
+    "title": "Digital Twin: Enabling Technologies, Challenges and Open Research",
+    "authors": [
+      "Aidan Fuller",
+      "Zhong Fan",
+      "Charles Day",
+      "Chris Barlow"
+    ],
+    "year": 2020,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2020.2998358",
+    "citation_count": 2604,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2402202411",
+    "title": "Challenges in the Treatment of Chronic Wounds",
+    "authors": [
+      "Robert G. Frykberg",
+      "Jaminelli Banks"
+    ],
+    "year": 2015,
+    "journal": "Advances in Wound Care",
+    "doi_or_url": "https://doi.org/10.1089/wound.2015.0635",
+    "citation_count": 2593,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2782590469",
+    "title": "Chemicals from lignin: an interplay of lignocellulose fractionation, depolymerisation, and upgrading",
+    "authors": [
+      "Wouter Schutyser",
+      "Tom Renders",
+      "Sander Van den Bosch",
+      "S.-F. Koelewijn",
+      "Gregg T. Beckham",
+      "Bert F. Sels"
+    ],
+    "year": 2018,
+    "journal": "Chemical Society Reviews",
+    "doi_or_url": "https://doi.org/10.1039/c7cs00566k",
+    "citation_count": 2523,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4389166035",
+    "title": "2023 ACC/AHA/ACCP/HRS Guideline for the Diagnosis and Management of Atrial Fibrillation: A Report of the American College of Cardiology/American Heart Association Joint Committee on Clinical Practice Guidelines",
+    "authors": [
+      "Jos\u00e9 A. Joglar",
+      "Mina K. Chung",
+      "Anastasia L. Armbruster",
+      "Emelia J. Benjamin",
+      "Janice Y. Chyou",
+      "Edmond M. Cronin",
+      "Anita Deswal",
+      "Lee L. Eckhardt",
+      "Zachary D. Goldberger",
+      "Rakesh Gopinathannair",
+      "B\u00fclent G\u00f6renek",
+      "Paul L. Hess"
+    ],
+    "year": 2023,
+    "journal": "Circulation",
+    "doi_or_url": "https://doi.org/10.1161/cir.0000000000001193",
+    "citation_count": 2500,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2979906316",
+    "title": "How artificial intelligence will change the future of marketing",
+    "authors": [
+      "Thomas H. Davenport",
+      "Abhijit Guha",
+      "Dhruv Grewal",
+      "Timna Bre\u00dfgott"
+    ],
+    "year": 2019,
+    "journal": "Journal of the Academy of Marketing Science",
+    "doi_or_url": "https://doi.org/10.1007/s11747-019-00696-0",
+    "citation_count": 2448,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2006181802",
+    "title": "Effectiveness of L2 Instruction: A Research Synthesis and Quantitative Meta\u2010analysis",
+    "authors": [
+      "John M. Norris",
+      "Lourdes Ortega"
+    ],
+    "year": 2000,
+    "journal": "Language Learning",
+    "doi_or_url": "https://doi.org/10.1111/0023-8333.00136",
+    "citation_count": 2393,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2167293745",
+    "title": "Grounding language in action",
+    "authors": [
+      "Arthur M. Glenberg",
+      "Michael P. Kaschak"
+    ],
+    "year": 2002,
+    "journal": "Psychonomic Bulletin & Review",
+    "doi_or_url": "https://doi.org/10.3758/bf03196313",
+    "citation_count": 2344,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2922903482",
+    "title": "Automation and New Tasks: How Technology Displaces and Reinstates Labor",
+    "authors": [
+      "Daron Acemo\u011flu",
+      "Pascual Restrepo"
+    ],
+    "year": 2019,
+    "journal": "The Journal of Economic Perspectives",
+    "doi_or_url": "https://doi.org/10.1257/jep.33.2.3",
+    "citation_count": 2289,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2164058388",
+    "title": "Masked Presentations of Emotional Facial Expressions Modulate Amygdala Activity without Explicit Knowledge",
+    "authors": [
+      "Paul J. Whalen",
+      "Scott L. Rauch",
+      "Nancy L. Etcoff",
+      "Sean C. McInerney",
+      "Michael B. Lee",
+      "Michael A. Jenike"
+    ],
+    "year": 1998,
+    "journal": "Journal of Neuroscience",
+    "doi_or_url": "https://doi.org/10.1523/jneurosci.18-01-00411.1998",
+    "citation_count": 2222,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2120409145",
+    "title": "FREQUENCY EFFECTS IN LANGUAGE PROCESSING",
+    "authors": [
+      "Nick C. Ellis"
+    ],
+    "year": 2002,
+    "journal": "Studies in Second Language Acquisition",
+    "doi_or_url": "https://doi.org/10.1017/s0272263102002024",
+    "citation_count": 2196,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2035217519",
+    "title": "The Androgen Excess and PCOS Society criteria for the polycystic ovary syndrome: the complete task force report",
+    "authors": [
+      "Ricardo Azziz",
+      "Enrico Carmina",
+      "Didier Dewailly",
+      "Evanthia Diamanti\u2010Kandarakis",
+      "H\u00e9ctor F. Escobar\u2010Morreale",
+      "Walter Futterweit",
+      "Onno E. Jan\u00dfen",
+      "Richard S. Legro",
+      "Robert J. Norman",
+      "Ann E. Taylor",
+      "Selma F. Witchel"
+    ],
+    "year": 2008,
+    "journal": "Fertility and Sterility",
+    "doi_or_url": "https://doi.org/10.1016/j.fertnstert.2008.06.035",
+    "citation_count": 2127,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3040838455",
+    "title": "Event-Based Vision: A Survey",
+    "authors": [
+      "Guillermo Gallego",
+      "Tobi Delbruck",
+      "Garrick Orchard",
+      "Chiara Bartolozzi",
+      "Brian Taba",
+      "Andrea Censi",
+      "Stefan Leutenegger",
+      "Andrew J. Davison",
+      "Jorg Conradt",
+      "Kostas Daniilidis",
+      "Davide Scaramuzza"
+    ],
+    "year": 2020,
+    "journal": "IEEE Transactions on Pattern Analysis and Machine Intelligence",
+    "doi_or_url": "https://doi.org/10.1109/tpami.2020.3008413",
+    "citation_count": 2108,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2070205520",
+    "title": "The Sketch Engine",
+    "authors": [
+      "Adam Kilgarriff",
+      "V\u00edt Baisa",
+      "Jan Bu\u0161ta",
+      "Milo\u0161 Jakub\u00ed\u010dek",
+      "Vojt\u011bch Kov\u00e1\u0159",
+      "Jan Michelfeit",
+      "Pavel Rychl\u00fd",
+      "V\u00edt Suchomel"
+    ],
+    "year": 2014,
+    "journal": "Lexicography",
+    "doi_or_url": "https://doi.org/10.1007/s40607-014-0009-9",
+    "citation_count": 2065,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2125976408",
+    "title": "\u201cEconomic man\u201d in cross-cultural perspective: Behavioral experiments in 15 small-scale societies",
+    "authors": [
+      "Joseph Henrich",
+      "Robert Boyd",
+      "Samuel Bowles",
+      "Colin F. Camerer",
+      "Ernst Fehr",
+      "Herbert Gintis",
+      "Richard McElreath",
+      "Michael Alvard",
+      "Abigail Barr",
+      "Jean Ensminger",
+      "Natalie Henrich",
+      "Kim Hill"
+    ],
+    "year": 2005,
+    "journal": "Behavioral and Brain Sciences",
+    "doi_or_url": "https://doi.org/10.1017/s0140525x05000142",
+    "citation_count": 1932,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3013277995",
+    "title": "Can AI Help in Screening Viral and COVID-19 Pneumonia?",
+    "authors": [
+      "Muhammad E. H. Chowdhury",
+      "Tawsifur Rahman",
+      "Amith Khandakar",
+      "Rashid Mazhar",
+      "Muhammad Abdul Kadir",
+      "Zaid Bin Mahbub",
+      "Khandaker Reajul Islam",
+      "Muhammad Salman Khan",
+      "Atif Iqbal",
+      "Nasser Al Emadi",
+      "Mamun Bin Ibne Reaz",
+      "Mohammad Tariqul Islam"
+    ],
+    "year": 2020,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2020.3010287",
+    "citation_count": 1918,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2260783129",
+    "title": "Network Function Virtualization: State-of-the-Art and Research Challenges",
+    "authors": [
+      "Rashid Mijumbi",
+      "Joan Serrat",
+      "Juan\u2010Luis Gorricho",
+      "Niels Bouten",
+      "Filip De Turck",
+      "Raouf Boutaba"
+    ],
+    "year": 2015,
+    "journal": "IEEE Communications Surveys & Tutorials",
+    "doi_or_url": "https://doi.org/10.1109/comst.2015.2477041",
+    "citation_count": 1893,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2890627641",
+    "title": "Prevalence of Burnout Among Physicians",
+    "authors": [
+      "Lisa S. Rotenstein",
+      "Matthew Torre",
+      "Marco A. Ramos",
+      "Rachael Rosales",
+      "Constance Guille",
+      "Srijan Sen",
+      "Douglas A. Mata"
+    ],
+    "year": 2018,
+    "journal": "JAMA",
+    "doi_or_url": "https://doi.org/10.1001/jama.2018.12777",
+    "citation_count": 1884,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2562199918",
+    "title": "Enhancing Our Lives with Immersive Virtual Reality",
+    "authors": [
+      "Mel Slater",
+      "Mar\u00eda V. S\u00e1nchez-Vives"
+    ],
+    "year": 2016,
+    "journal": "Frontiers in Robotics and AI",
+    "doi_or_url": "https://doi.org/10.3389/frobt.2016.00074",
+    "citation_count": 1880,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4386142022",
+    "title": "Interpreting Black-Box Models: A Review on Explainable Artificial Intelligence",
+    "authors": [
+      "Vikas Hassija",
+      "Vinay Chamola",
+      "Atmesh Mahapatra",
+      "Abhinandan Singal",
+      "Divyansh Goel",
+      "Kaizhu Huang",
+      "Simone Scardapane",
+      "Indro Spinelli",
+      "Mufti Mahmud",
+      "Amir Hussain"
+    ],
+    "year": 2023,
+    "journal": "Cognitive Computation",
+    "doi_or_url": "https://doi.org/10.1007/s12559-023-10179-8",
+    "citation_count": 1840,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1991418004",
+    "title": "Orchestrating Impartiality: The Impact of \u201cBlind\u201d Auditions on Female Musicians",
+    "authors": [
+      "Claudia Goldin",
+      "Cecilia Elena Rouse"
+    ],
+    "year": 2000,
+    "journal": "American Economic Review",
+    "doi_or_url": "https://doi.org/10.1257/aer.90.4.715",
+    "citation_count": 1769,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2615459164",
+    "title": "On Multi-Access Edge Computing: A Survey of the Emerging 5G Network Edge Cloud Architecture and Orchestration",
+    "authors": [
+      "Tarik Taleb",
+      "Konstantinos Samdanis",
+      "Badr Eddine Mada",
+      "Hannu Flinck",
+      "Sunny Dutta",
+      "Dario Sabella"
+    ],
+    "year": 2017,
+    "journal": "IEEE Communications Surveys & Tutorials",
+    "doi_or_url": "https://doi.org/10.1109/comst.2017.2705720",
+    "citation_count": 1749,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3126686235",
+    "title": "The Road Towards 6G: A Comprehensive Survey",
+    "authors": [
+      "Wei Jiang",
+      "Bin Han",
+      "Mohammad Asif Habibi",
+      "Hans Dieter Schotten"
+    ],
+    "year": 2021,
+    "journal": "IEEE Open Journal of the Communications Society",
+    "doi_or_url": "https://doi.org/10.1109/ojcoms.2021.3057679",
+    "citation_count": 1515,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2761197918",
+    "title": "Mind the Hype: A Critical Evaluation and Prescriptive Agenda for Research on Mindfulness and Meditation",
+    "authors": [
+      "Nicholas T. Van Dam",
+      "Marieke K. van Vugt",
+      "David R. Vago",
+      "Laura Schmalzl",
+      "Clifford D. Saron",
+      "Andrew Olendzki",
+      "Ted Meissner",
+      "Sara W. Lazar",
+      "Catherine E. Kerr",
+      "Jolie Gorchov",
+      "Kieran C. R. Fox",
+      "Brent A. Field"
+    ],
+    "year": 2017,
+    "journal": "Perspectives on Psychological Science",
+    "doi_or_url": "https://doi.org/10.1177/1745691617709589",
+    "citation_count": 1508,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2038252642",
+    "title": "Promoting Self-Regulation in Science Education: Metacognition as Part of a Broader Perspective on Learning",
+    "authors": [
+      "Gregory Schraw",
+      "Kent J. Crippen",
+      "Kendall Hartley"
+    ],
+    "year": 2006,
+    "journal": "Research in Science Education",
+    "doi_or_url": "https://doi.org/10.1007/s11165-005-3917-8",
+    "citation_count": 1501,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2605729742",
+    "title": "EASL Clinical Practice Guidelines: The diagnosis and management of patients with primary biliary cholangitis",
+    "authors": [
+      "Gideon M. Hirschfield",
+      "Ulrich Beuers",
+      "Christophe Corpechot",
+      "Pietro Invernizzi",
+      "David Jones",
+      "Marco Marzioni",
+      "Christoph Schramm"
+    ],
+    "year": 2017,
+    "journal": "Journal of Hepatology",
+    "doi_or_url": "https://doi.org/10.1016/j.jhep.2017.03.022",
+    "citation_count": 1482,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2895533920",
+    "title": "Management of hyperglycaemia in type 2 diabetes, 2018. A consensus report by the American Diabetes Association (ADA) and the European Association for the Study of Diabetes (EASD)",
+    "authors": [
+      "Melanie J. Davies",
+      "David A. D\u2019Alessio",
+      "Judith Fradkin",
+      "Walter N. Kernan",
+      "Chantal Mathieu",
+      "Geltrude Mingrone",
+      "Peter Rossing",
+      "\u0391\u03c0\u03cc\u03c3\u03c4\u03bf\u03bb\u03bf\u03c2 \u03a4\u03c3\u03ac\u03c0\u03b1\u03c2",
+      "Deborah J. Wexler",
+      "John B. Buse"
+    ],
+    "year": 2018,
+    "journal": "Diabetologia",
+    "doi_or_url": "https://doi.org/10.1007/s00125-018-4729-5",
+    "citation_count": 1470,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4297983178",
+    "title": "Traumatic brain injury: progress and challenges in prevention, clinical care, and research",
+    "authors": [
+      "Andrew I.R. Maas",
+      "David Menon",
+      "Geoffrey T. Manley",
+      "Mathew Abrams",
+      "Cecilia \u00c5kerlund",
+      "Nada An\u0111eli\u0107",
+      "Marcel Aries",
+      "Tom Bashford",
+      "Michael J. Bell",
+      "Yelena G. Bodien",
+      "Benjamin L. Brett",
+      "Andr\u00e1s B\u00fcki"
+    ],
+    "year": 2022,
+    "journal": "The Lancet Neurology",
+    "doi_or_url": "https://doi.org/10.1016/s1474-4422(22)00309-x",
+    "citation_count": 1429,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2123786976",
+    "title": "The emulation theory of representation: Motor control, imagery, and perception",
+    "authors": [
+      "Rick Grush"
+    ],
+    "year": 2004,
+    "journal": "Behavioral and Brain Sciences",
+    "doi_or_url": "https://doi.org/10.1017/s0140525x04000093",
+    "citation_count": 1386,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2116609513",
+    "title": "Helping Doctors and Patients Make Sense of Health Statistics",
+    "authors": [
+      "Gerd Gigerenzer",
+      "Wolfgang Gaissmaier",
+      "Elke Kurz\u2010Milcke",
+      "Lisa M. Schwartz",
+      "Steven Woloshin"
+    ],
+    "year": 2007,
+    "journal": "Gothic.net",
+    "doi_or_url": "https://doi.org/10.1111/j.1539-6053.2008.00033.x",
+    "citation_count": 1347,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4400789899",
+    "title": "On world development indicators",
+    "authors": [
+      "\u042e.\u041f. \u041b\u0443\u043a\u0430\u0448\u0438\u043d",
+      "\u041b.\u0418. \u0420\u0430\u0445\u043b\u0438\u043d\u0430"
+    ],
+    "year": 2021,
+    "journal": "Vestnik MIRBIS.",
+    "doi_or_url": "https://doi.org/10.25634/mirbis.2021.2.1",
+    "citation_count": 1311,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4320288076",
+    "title": "Global health 2035: a world converging within a generation",
+    "authors": [
+      "Dean T. Jamison",
+      "Lawrence H. Summers",
+      "George A.O. Alleyne",
+      "Kenneth J. Arrow",
+      "Seth Berkley",
+      "Agn\u00e8s Binagwaho",
+      "Flavia Bustreo",
+      "David Evans",
+      "Richard Feachem",
+      "Julio Frenk",
+      "Gargee Ghosh",
+      "Sue J. Goldie"
+    ],
+    "year": 2013,
+    "journal": "The Lancet",
+    "doi_or_url": "https://doi.org/10.1016/s0140-6736(13)62105-4",
+    "citation_count": 1233,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3046539507",
+    "title": "Impact of COVID-19 pandemic on information management research and practice: Transforming education, work and life",
+    "authors": [
+      "Yogesh K. Dwivedi",
+      "David L. Hughes",
+      "Crispin Coombs",
+      "Ioanna Constantiou",
+      "Yanqing Duan",
+      "John S. Edwards",
+      "Babita Gupta",
+      "Banita Lal",
+      "Santosh K. Misra",
+      "Prakhar Prashant",
+      "Ramakrishnan Raman",
+      "Nripendra P. Rana"
+    ],
+    "year": 2020,
+    "journal": "International Journal of Information Management",
+    "doi_or_url": "https://doi.org/10.1016/j.ijinfomgt.2020.102211",
+    "citation_count": 1223,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2899742633",
+    "title": "Global, regional, and national age-sex-specific mortality and life expectancy, 1950\u20132017: a systematic analysis for the Global Burden of Disease Study 2017",
+    "authors": [
+      "Daniel Dicker",
+      "Grant Nguyen",
+      "Degu Abate",
+      "Kalkidan Hassen Abate",
+      "Solom\u00f3n Mequanente Abay",
+      "Cristiana Abbafati",
+      "Nooshin Abbasi",
+      "Hedayat Abbastabar",
+      "Foad Abd-Allah",
+      "Jemal Abdela",
+      "Ahmed Abdelalim",
+      "Omar Abdel\u2010Rahman"
+    ],
+    "year": 2018,
+    "journal": "The Lancet",
+    "doi_or_url": "https://doi.org/10.1016/s0140-6736(18)31891-9",
+    "citation_count": 1217,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2115649012",
+    "title": "Scholars Before Researchers: On the Centrality of the Dissertation Literature Review in Research Preparation",
+    "authors": [
+      "David N. Boote",
+      "Penny Beile"
+    ],
+    "year": 2005,
+    "journal": "Educational Researcher",
+    "doi_or_url": "https://doi.org/10.3102/0013189x034006003",
+    "citation_count": 1207,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4211017739",
+    "title": "Machine behaviour",
+    "authors": [
+      "Iyad Rahwan",
+      "Manuel Cebri\u00e1n",
+      "Nick Obradovich",
+      "Josh Bongard",
+      "Jean\u2010Fran\u00e7ois Bonnefon",
+      "Cynthia Breazeal",
+      "Jacob W. Crandall",
+      "Nicholas A. Christakis",
+      "Iain D. Couzin",
+      "Matthew O. Jackson",
+      "Nicholas R. Jennings",
+      "Ece Kamar"
+    ],
+    "year": 2019,
+    "journal": "Nature",
+    "doi_or_url": "https://doi.org/10.1038/s41586-019-1138-y",
+    "citation_count": 1203,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2107753673",
+    "title": "A National Study of School Effectiveness for Language Minority Students' Long-Term Academic Achievement",
+    "authors": [
+      "Wayne P. Thomas",
+      "Virginia P. Collier"
+    ],
+    "year": 2002,
+    "journal": "eScholarship (California Digital Library)",
+    "doi_or_url": "https://openalex.org/W2107753673",
+    "citation_count": 1201,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3191864380",
+    "title": "International Exercise Recommendations in Older Adults (ICFSR): Expert Consensus Guidelines",
+    "authors": [
+      "M\u00edkel Izquierdo",
+      "Reshma Aziz Merchant",
+      "John E. Morley",
+      "Stefan D. Anker",
+      "Iv\u00e1n Aprahamian",
+      "Hidenori Arai",
+      "Myl\u00e8ne Aubertin\u2010Leheudre",
+      "Roberto Bernabei",
+      "Eduardo Lusa Cadore",
+      "Matteo Cesari",
+      "Liang\u2010Kung Chen",
+      "Philipe de Souto Barreto"
+    ],
+    "year": 2021,
+    "journal": "The journal of nutrition health & aging",
+    "doi_or_url": "https://doi.org/10.1007/s12603-021-1665-8",
+    "citation_count": 1195,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1998099504",
+    "title": "Atlantic Hurricane Database Uncertainty and Presentation of a New Database Format",
+    "authors": [
+      "Christopher W. Landsea",
+      "James L. Franklin"
+    ],
+    "year": 2013,
+    "journal": "Monthly Weather Review",
+    "doi_or_url": "https://doi.org/10.1175/mwr-d-12-00254.1",
+    "citation_count": 1194,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2128536774",
+    "title": "Content Validity\u2014Establishing and Reporting the Evidence in Newly Developed Patient-Reported Outcomes (PRO) Instruments for Medical Product Evaluation: ISPOR PRO Good Research Practices Task Force Report: Part 1\u2014Eliciting Concepts for a New PRO Instrument",
+    "authors": [
+      "Donald L. Patrick",
+      "Laurie B. Burke",
+      "Chad Gwaltney",
+      "Nancy Kline Leidy",
+      "Mona Martin",
+      "Elizabeth Molsen",
+      "Lena Ring"
+    ],
+    "year": 2011,
+    "journal": "Value in Health",
+    "doi_or_url": "https://doi.org/10.1016/j.jval.2011.06.014",
+    "citation_count": 1103,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2113974159",
+    "title": "The Transparency of Experience",
+    "authors": [
+      "M. G. F. Martin"
+    ],
+    "year": 2002,
+    "journal": "Mind & Language",
+    "doi_or_url": "https://doi.org/10.1111/1468-0017.00205",
+    "citation_count": 1087,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1982044043",
+    "title": "Classroom Management: A Critical Part of Educational Psychology, With Implications for Teacher Education",
+    "authors": [
+      "Edmund T. Emmer",
+      "Laura M. Stough"
+    ],
+    "year": 2001,
+    "journal": "Educational Psychologist",
+    "doi_or_url": "https://doi.org/10.1207/s15326985ep3602_5",
+    "citation_count": 1032,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2131722081",
+    "title": "Estrogen replacement therapy for treatment of mild to moderate Alzheimer disease: a randomized controlled trial. Alzheimer's Disease Cooperative Study.",
+    "authors": [
+      "Ruth A. Mulnard",
+      "Carl W. Cotman",
+      "Claudia H. Kawas",
+      "Christopher H. van Dyck",
+      "Mary Sano",
+      "Rachelle S. Doody",
+      "Elizabeth Koss",
+      "Eric Pfeiffer",
+      "Shelia Jin",
+      "Anthony Gamst",
+      "Michael Grundman",
+      "Ronald G. Thomas"
+    ],
+    "year": 2000,
+    "journal": "PubMed",
+    "doi_or_url": "https://doi.org/10.1001/jama.283.8.1007",
+    "citation_count": 991,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2144872492",
+    "title": "Human Empathy Through the Lens of Social Neuroscience",
+    "authors": [
+      "Jean Decety",
+      "Claus Lamm"
+    ],
+    "year": 2006,
+    "journal": "The Scientific World JOURNAL",
+    "doi_or_url": "https://doi.org/10.1100/tsw.2006.221",
+    "citation_count": 991,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2100074107",
+    "title": "Flexible Electronics: The Next Ubiquitous Platform",
+    "authors": [
+      "Arokia Nathan",
+      "Arman Ahnood",
+      "Matthew T. Cole",
+      "Sungsik Lee",
+      "Yuji Suzuki",
+      "Pritesh Hiralal",
+      "Francesco Bonaccorso",
+      "Tawfique Hasan",
+      "Luis Garcia\u2010Gancedo",
+      "Andriy Dyadyusha",
+      "Samiul Haque",
+      "Piers Andrew"
+    ],
+    "year": 2012,
+    "journal": "Proceedings of the IEEE",
+    "doi_or_url": "https://doi.org/10.1109/jproc.2012.2190168",
+    "citation_count": 988,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3101981467",
+    "title": "A Survey on the Explainability of Supervised Machine Learning",
+    "authors": [
+      "Nadia Burkart",
+      "Marco F. Huber"
+    ],
+    "year": 2021,
+    "journal": "Journal of Artificial Intelligence Research",
+    "doi_or_url": "https://doi.org/10.1613/jair.1.12228",
+    "citation_count": 968,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4295122555",
+    "title": "Deep Residual Learning for Image Recognition: A Survey",
+    "authors": [
+      "Muhammad Shafiq",
+      "Zhaoquan Gu"
+    ],
+    "year": 2022,
+    "journal": "Applied Sciences",
+    "doi_or_url": "https://doi.org/10.3390/app12188972",
+    "citation_count": 961,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2118615835",
+    "title": "Sensor Mania! The Internet of Things, Wearable Computing, Objective Metrics, and the Quantified Self 2.0",
+    "authors": [
+      "Melanie Swan"
+    ],
+    "year": 2012,
+    "journal": "Journal of Sensor and Actuator Networks",
+    "doi_or_url": "https://doi.org/10.3390/jsan1030217",
+    "citation_count": 933,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2999516102",
+    "title": "The importance of vector control for the control and elimination of vector-borne diseases",
+    "authors": [
+      "Anne L. Wilson",
+      "Orin Courtenay",
+      "Louise A. Kelly\u2010Hope",
+      "Thomas W. Scott",
+      "Willem Takken",
+      "Stephen J. Torr",
+      "Steve W. Lindsay"
+    ],
+    "year": 2020,
+    "journal": "PLoS neglected tropical diseases",
+    "doi_or_url": "https://doi.org/10.1371/journal.pntd.0007831",
+    "citation_count": 919,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1494229485",
+    "title": "Pharmacological Management of Persistent Pain in Older Persons",
+    "authors": [
+      "American Geriatrics Society Panel on the Pharmacological Management of Persistent Pain in Older Persons, Reprinted with permission from The American Geriatrics Society. Original article appears in J Am Geriatr Soc 2009;57:1331\u20131346."
+    ],
+    "year": 2009,
+    "journal": "Pain Medicine",
+    "doi_or_url": "https://doi.org/10.1111/j.1526-4637.2009.00699.x",
+    "citation_count": 916,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1994414501",
+    "title": "Geographic information systems and science",
+    "authors": [
+      "A. Retalis"
+    ],
+    "year": 2005,
+    "journal": "The Photogrammetric Record",
+    "doi_or_url": "https://doi.org/10.1111/j.1477-9730.2005.00343_5.x",
+    "citation_count": 912,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1980240171",
+    "title": "AT THE INTERFACE: DYNAMIC INTERACTIONS OF EXPLICIT AND IMPLICIT LANGUAGE KNOWLEDGE",
+    "authors": [
+      "Nick C. Ellis"
+    ],
+    "year": 2005,
+    "journal": "Studies in Second Language Acquisition",
+    "doi_or_url": "https://doi.org/10.1017/s027226310505014x",
+    "citation_count": 880,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2077266128",
+    "title": "25th Anniversary Article: Semiconductor Nanowires \u2013 Synthesis, Characterization, and Applications",
+    "authors": [
+      "Neil P. Dasgupta",
+      "Jianwei Sun",
+      "Chong Liu",
+      "Sarah Brittman",
+      "Sean C. Andrews",
+      "Jongwoo Lim",
+      "Hanwei Gao",
+      "Ruoxue Yan",
+      "Peidong Yang"
+    ],
+    "year": 2014,
+    "journal": "Advanced Materials",
+    "doi_or_url": "https://doi.org/10.1002/adma.201305929",
+    "citation_count": 880,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2129172712",
+    "title": "Stakeholder collaboration and heritage management",
+    "authors": [
+      "Christina Aas",
+      "Adele Ladkin",
+      "John Fletcher"
+    ],
+    "year": 2005,
+    "journal": "Annals of Tourism Research",
+    "doi_or_url": "https://doi.org/10.1016/j.annals.2004.04.005",
+    "citation_count": 877,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2314780373",
+    "title": "Quality-of-life measures in chronic diseases of childhood",
+    "authors": [
+      "Christine Eiser",
+      "Rachel Morse"
+    ],
+    "year": 2001,
+    "journal": "Health Technology Assessment",
+    "doi_or_url": "https://doi.org/10.3310/hta5040",
+    "citation_count": 871,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1828019950",
+    "title": "Physical illness in patients with severe mental disorders. II. Barriers to care, monitoring and treatment guidelines, plus recommendations at the system and individual level",
+    "authors": [
+      "MARC DE HERT",
+      "Dan Cohen",
+      "Julio Bobes",
+      "Marcelo Cetkovich",
+      "Stefan Leucht",
+      "David M. Ndetei",
+      "John W. Newcomer",
+      "Richard Uwakwe",
+      "Itsuo Asai",
+      "Hans\u2010J\u00fcrgen M\u00f6ller",
+      "Shiv Gautam",
+      "Johan Detraux"
+    ],
+    "year": 2011,
+    "journal": "World Psychiatry",
+    "doi_or_url": "https://doi.org/10.1002/j.2051-5545.2011.tb00036.x",
+    "citation_count": 871,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3023042104",
+    "title": "QSAR without borders",
+    "authors": [
+      "Eugene Muratov",
+      "J\u00fcrgen Bajorath",
+      "Robert P. Sheridan",
+      "Igor V. Tetko",
+      "Dmitry Filimonov",
+      "Vladimir Poroikov",
+      "Tudor I. Oprea",
+      "Igor I. Baskin",
+      "Alexandre Varnek",
+      "Adri\u00e1n E. Roitberg",
+      "Olexandr Isayev",
+      "Stefano Curtalolo"
+    ],
+    "year": 2020,
+    "journal": "Chemical Society Reviews",
+    "doi_or_url": "https://doi.org/10.1039/d0cs00098a",
+    "citation_count": 869,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1964749510",
+    "title": "Design and use of questionnaires: a review of best practice applicable to surveys of health service staff and patients",
+    "authors": [
+      "Elaine McColl",
+      "Ann Jacoby",
+      "L Thomas",
+      "Jennifer Soutter",
+      "Claire Bamford",
+      "N Steen",
+      "Rijil Thomas",
+      "Eric Harvey",
+      "Andrew Garratt",
+      "J Bond"
+    ],
+    "year": 2001,
+    "journal": "Health Technology Assessment",
+    "doi_or_url": "https://doi.org/10.3310/hta5310",
+    "citation_count": 806,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4383913712",
+    "title": "Human resource management in the age of generative artificial intelligence: Perspectives and research directions on ChatGPT",
+    "authors": [
+      "Pawan Budhwar",
+      "Soumyadeb Chowdhury",
+      "Geoffrey Wood",
+      "Herman Aguinis",
+      "Greg J. Bamber",
+      "Jose R. Beltran",
+      "Paul Boselie",
+      "Fang Lee Cooke",
+      "Stephanie Decker",
+      "Angelo S. DeNisi",
+      "Prasanta Kumar Dey",
+      "David Guest"
+    ],
+    "year": 2023,
+    "journal": "Human Resource Management Journal",
+    "doi_or_url": "https://doi.org/10.1111/1748-8583.12524",
+    "citation_count": 799,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2989178978",
+    "title": "5G network slicing using SDN and NFV: A survey of taxonomy, architectures and future challenges",
+    "authors": [
+      "Alcardo Alex Barakabitze",
+      "Arslan Ahmad",
+      "Rashid Mijumbi",
+      "Andrew Hines"
+    ],
+    "year": 2019,
+    "journal": "Computer Networks",
+    "doi_or_url": "https://doi.org/10.1016/j.comnet.2019.106984",
+    "citation_count": 791,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2099804514",
+    "title": "Value Creation by Toolkits for User Innovation and Design: The Case of the Watch Market",
+    "authors": [
+      "Nikolaus Franke",
+      "Frank T. Piller"
+    ],
+    "year": 2004,
+    "journal": "Journal of Product Innovation Management",
+    "doi_or_url": "https://doi.org/10.1111/j.0737-6782.2004.00094.x",
+    "citation_count": 785,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4295125684",
+    "title": "American College of Rheumatology/European League Against Rheumatism Provisional Definition of Remission in Rheumatoid Arthritis for Clinical Trials",
+    "authors": [
+      "David T. Felson",
+      "Josef S Smolen",
+      "George A. Wells",
+      "Bin Zhang",
+      "L. van Tuyl",
+      "Julia Funovits",
+      "Daniel Aletaha",
+      "Cornelia F Allaart",
+      "Joan M. Bathon",
+      "Stefano Bombardieri",
+      "Peter Brooks",
+      "D. Andrew Brown"
+    ],
+    "year": 2011,
+    "journal": "Annals of the Rheumatic Diseases",
+    "doi_or_url": "https://doi.org/10.1136/ard.2011.149765",
+    "citation_count": 778,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2902680660",
+    "title": "Thinking about the Coding Process in Qualitative Data Analysis",
+    "authors": [
+      "Victoria Elliott"
+    ],
+    "year": 2018,
+    "journal": "The Qualitative Report",
+    "doi_or_url": "https://doi.org/10.46743/2160-3715/2018.3560",
+    "citation_count": 746,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2108231714",
+    "title": "A stakeholder analysis",
+    "authors": [
+      "Z. Varvasovszky"
+    ],
+    "year": 2000,
+    "journal": "Health Policy and Planning",
+    "doi_or_url": "https://doi.org/10.1093/heapol/15.3.338",
+    "citation_count": 740,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2979040987",
+    "title": "Comprehensive Review of Artificial Neural Network Applications to Pattern Recognition",
+    "authors": [
+      "Oludare Isaac Abiodun",
+      "Muhammad Ubale Kiru",
+      "Aman Jantan",
+      "Abiodun Esther Omolara",
+      "Kemi Victoria Dada",
+      "Abubakar Malah Umar",
+      "OKAFOR UCHENWA LINUS",
+      "Humaira Arshad",
+      "Abdullahi Aminu Kazaure",
+      "Usman M. Gana"
+    ],
+    "year": 2019,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2019.2945545",
+    "citation_count": 737,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1479801386",
+    "title": "Guidance on the management of pain in older people",
+    "authors": [
+      "Aza Abdulla",
+      "Nicola Adams",
+      "Margaret Bone",
+      "Alison M. Elliott",
+      "Jean Gaffin",
+      "Derek Jones",
+      "Roger Knaggs",
+      "Denis Martin",
+      "Liz Sampson",
+      "Pat Schofield"
+    ],
+    "year": 2013,
+    "journal": "Age and Ageing",
+    "doi_or_url": "https://doi.org/10.1093/ageing/afs200",
+    "citation_count": 734,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4387445706",
+    "title": "Pragmatic solutions to reduce the global burden of stroke: a World Stroke Organization\u2013Lancet Neurology Commission",
+    "authors": [
+      "Valery L. Feigin",
+      "Mayowa Owolabi",
+      "Valery L. Feigin",
+      "Foad Abd-Allah",
+      "Rufus Akinyemi",
+      "Natalia V. Bhattacharjee",
+      "Michael Brainin",
+      "Jackie Cao",
+      "Valeria Caso",
+      "Bronte Dalton",
+      "Alan Davis",
+      "Robert J. Dempsey"
+    ],
+    "year": 2023,
+    "journal": "The Lancet Neurology",
+    "doi_or_url": "https://doi.org/10.1016/s1474-4422(23)00277-6",
+    "citation_count": 713,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2146670786",
+    "title": "Epidemiology and costs of chronic obstructive pulmonary disease",
+    "authors": [
+      "K.R. Chapman",
+      "David M. Mannino",
+      "Joan B. Soriano",
+      "P. Vermeire",
+      "A. Sonia Buist",
+      "Michael J. Thun",
+      "Carol Connell",
+      "Ahmedin Jemal",
+      "Todd A. Lee",
+      "Marc Miravitlles",
+      "Sarah Aldington",
+      "Richard Beasley"
+    ],
+    "year": 2005,
+    "journal": "European Respiratory Journal",
+    "doi_or_url": "https://doi.org/10.1183/09031936.06.00024505",
+    "citation_count": 709,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2074944495",
+    "title": "Methodologies, tools and languages for building ontologies. Where is their meeting point?",
+    "authors": [
+      "\u00d3scar Corcho",
+      "Mariano Fern\u00e1ndez\u2010L\u00f3pez",
+      "Asunc\u00edon G\u00f3mez-P\u00e9rez"
+    ],
+    "year": 2003,
+    "journal": "Data & Knowledge Engineering",
+    "doi_or_url": "https://doi.org/10.1016/s0169-023x(02)00195-7",
+    "citation_count": 708,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2502460933",
+    "title": "The Geography of Complex Knowledge",
+    "authors": [
+      "Pierre\u2010Alexandre Balland",
+      "David L. Rigby"
+    ],
+    "year": 2016,
+    "journal": "Economic Geography",
+    "doi_or_url": "https://doi.org/10.1080/00130095.2016.1205947",
+    "citation_count": 706,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2146569830",
+    "title": "Marine litter within the European Marine Strategy Framework Directive",
+    "authors": [
+      "Fran\u00e7ois Galgani",
+      "Georg Hanke",
+      "Stefan Werner",
+      "L. De Vrees"
+    ],
+    "year": 2013,
+    "journal": "ICES Journal of Marine Science",
+    "doi_or_url": "https://doi.org/10.1093/icesjms/fst122",
+    "citation_count": 703,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2073929588",
+    "title": "Cognitive control and parsing: Reexamining the role of Broca\u2019s area in sentence comprehension",
+    "authors": [
+      "Jared M. Novick",
+      "John C. Trueswell",
+      "Sharon L. Thompson\u2010Schill"
+    ],
+    "year": 2005,
+    "journal": "Cognitive Affective & Behavioral Neuroscience",
+    "doi_or_url": "https://doi.org/10.3758/cabn.5.3.263",
+    "citation_count": 698,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4315977496",
+    "title": "A Survey of Graph Neural Networks for Recommender Systems: Challenges, Methods, and Directions",
+    "authors": [
+      "Chen Gao",
+      "Yu Zheng",
+      "Nian Li",
+      "Yinfeng Li",
+      "Yingrong Qin",
+      "Jinghua Piao",
+      "Yuhan Quan",
+      "Jianxin Chang",
+      "Depeng Jin",
+      "Xiangnan He",
+      "Yong Li"
+    ],
+    "year": 2023,
+    "journal": "ACM Transactions on Recommender Systems",
+    "doi_or_url": "https://doi.org/10.1145/3568022",
+    "citation_count": 697,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4381848566",
+    "title": "Connecting the dots in trustworthy Artificial Intelligence: From AI principles, ethics, and key requirements to responsible AI systems and regulation",
+    "authors": [
+      "Natalia D\u00edaz-Rodr\u00edguez",
+      "Javier Del Ser",
+      "Mark Coeckelbergh",
+      "Marcos L\u00f3pez de Prado",
+      "Enrique Herrera\u2010Viedma",
+      "Francisco Herrera"
+    ],
+    "year": 2023,
+    "journal": "Information Fusion",
+    "doi_or_url": "https://doi.org/10.1016/j.inffus.2023.101896",
+    "citation_count": 682,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2798435682",
+    "title": "Explainable Recommendation: A Survey and New Perspectives",
+    "authors": [
+      "Yongfeng Zhang",
+      "Xu Chen"
+    ],
+    "year": 2020,
+    "journal": "Foundations and Trends\u00ae in Information Retrieval",
+    "doi_or_url": "https://doi.org/10.1561/1500000066",
+    "citation_count": 677,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2150031895",
+    "title": "The Netherlands: health system review.",
+    "authors": [
+      "Willemijn Sch\u00e4fer",
+      "Madelon Kroneman",
+      "W.G.W. Boerma",
+      "Michael van den Berg",
+      "G.P. Westert",
+      "W. Devill\u00e9",
+      "Ewout van Ginneken"
+    ],
+    "year": 2010,
+    "journal": "PubMed",
+    "doi_or_url": "https://openalex.org/W2150031895",
+    "citation_count": 673,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4367182096",
+    "title": "Participatory action research",
+    "authors": [
+      "Flora Cornish",
+      "Nancy Nyutsem Breton",
+      "Ulises Moreno-Tabarez",
+      "Jenna Delgado",
+      "Mohi Rua",
+      "Ama de\u2010Graft Aikins",
+      "Darrin Hodgetts"
+    ],
+    "year": 2023,
+    "journal": "Nature Reviews Methods Primers",
+    "doi_or_url": "https://doi.org/10.1038/s43586-023-00214-1",
+    "citation_count": 669,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3139657805",
+    "title": "Advancing Neuromorphic Computing With Loihi: A Survey of Results and Outlook",
+    "authors": [
+      "Mike Davies",
+      "Andreas Wild",
+      "Garrick Orchard",
+      "Yulia Sandamirskaya",
+      "G. A. Fonseca Guerra",
+      "Prasad Joshi",
+      "Philipp Plank",
+      "Sumedh R. Risbud"
+    ],
+    "year": 2021,
+    "journal": "Proceedings of the IEEE",
+    "doi_or_url": "https://doi.org/10.1109/jproc.2021.3067593",
+    "citation_count": 641,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2554416008",
+    "title": "Essential medicines for universal health coverage",
+    "authors": [
+      "Veronika J. Wirtz",
+      "Hans V. Hogerzeil",
+      "Andrew L Gray",
+      "Maryam Bigdeli",
+      "Cornelis P de Joncheere",
+      "Margaret Ewen",
+      "Martha Gyansa\u2010Lutterodt",
+      "Sun Jing",
+      "Vera L\u00facia Luiza",
+      "Regina M Mbindyo",
+      "Helene M\u00f6ller",
+      "Corrina Moucheraud"
+    ],
+    "year": 2016,
+    "journal": "The Lancet",
+    "doi_or_url": "https://doi.org/10.1016/s0140-6736(16)31599-9",
+    "citation_count": 632,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2135033721",
+    "title": "Research on Organizations and the Natural Environment, 1992-Present: A Review",
+    "authors": [
+      "Dror Etzion"
+    ],
+    "year": 2007,
+    "journal": "Journal of Management",
+    "doi_or_url": "https://doi.org/10.1177/0149206307302553",
+    "citation_count": 624,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2160234840",
+    "title": "The Simulation of Smiles (SIMS) model: Embodied simulation and the meaning of facial expression",
+    "authors": [
+      "Paula M. Niedenthal",
+      "Martial Mermillod",
+      "Marcus Maringer",
+      "Ursula He\u00df"
+    ],
+    "year": 2010,
+    "journal": "Behavioral and Brain Sciences",
+    "doi_or_url": "https://doi.org/10.1017/s0140525x10000865",
+    "citation_count": 620,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2898857410",
+    "title": "Action Plan for Stroke in Europe 2018\u20132030",
+    "authors": [
+      "Bo Norrving",
+      "Jon Barrick",
+      "Antoni D\u00e1valos",
+      "Martin Dichgans",
+      "Charlotte Cordonnier",
+      "Alla Guekht",
+      "K\u00fcr\u015fad Kutluk",
+      "Robert Mikul\u00edk",
+      "Joanna M. Wardlaw",
+      "Edo Richard",
+      "Darius G. Nabavi",
+      "Carlos A. Molina"
+    ],
+    "year": 2018,
+    "journal": "European Stroke Journal",
+    "doi_or_url": "https://doi.org/10.1177/2396987318808719",
+    "citation_count": 612,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2130221519",
+    "title": "Practice Parameter: Diagnostic assessment of the child with cerebral palsy [RETIRED]",
+    "authors": [
+      "Stephen Ashwal",
+      "Barry S. Russman",
+      "Peter A. Blasco",
+      "G. Miller",
+      "Anthony D. Sandler",
+      "Michael Shevell",
+      "Richard D. Stevenson"
+    ],
+    "year": 2004,
+    "journal": "Neurology",
+    "doi_or_url": "https://doi.org/10.1212/01.wnl.0000117981.35364.1b",
+    "citation_count": 608,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2070539418",
+    "title": "Why and how should we use environmental enrichment to tackle stereotypic behaviour?",
+    "authors": [
+      "Georgia Mason",
+      "Ros Clubb",
+      "Naomi Latham",
+      "S. Vickery"
+    ],
+    "year": 2006,
+    "journal": "Applied Animal Behaviour Science",
+    "doi_or_url": "https://doi.org/10.1016/j.applanim.2006.05.041",
+    "citation_count": 594,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2142589482",
+    "title": "Sublingual immunotherapy: World Allergy Organization position paper 2013 update",
+    "authors": [
+      "Giorgio Walter Canonica",
+      "Linda Cox",
+      "Ruby Pawankar",
+      "Carlos E. Baena\u2010Cagnani",
+      "Michael S. Blaiss",
+      "\u0421. \u0411\u043e\u043d\u0438\u043d\u0438",
+      "Jean Bousquet",
+      "Mois\u00e9s A. Calder\u00f3n",
+      "Enrico Compalati",
+      "Stephen R. Durham",
+      "Roy Gerth van Wijk",
+      "D\u00e9sir\u00e9e Larenas\u2010Linnemann"
+    ],
+    "year": 2014,
+    "journal": "World Allergy Organization Journal",
+    "doi_or_url": "https://doi.org/10.1186/1939-4551-7-6",
+    "citation_count": 594,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2037941593",
+    "title": "Toward An Integrative Perspective on Alliance Governance: Connecting Contract Design, Trust Dynamics, and Contract Application",
+    "authors": [
+      "Dries Faems",
+      "Maddy Janssens",
+      "Anoop Madhok",
+      "Bart Van Looy"
+    ],
+    "year": 2008,
+    "journal": "Academy of Management Journal",
+    "doi_or_url": "https://doi.org/10.5465/amj.2008.35732527",
+    "citation_count": 593,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W3008195728",
+    "title": "A Review on Challenges of Autonomous Mobile Robot and Sensor Fusion Methods",
+    "authors": [
+      "Mary B. Alatise",
+      "Gerhard P. Hancke"
+    ],
+    "year": 2020,
+    "journal": "IEEE Access",
+    "doi_or_url": "https://doi.org/10.1109/access.2020.2975643",
+    "citation_count": 586,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2115474429",
+    "title": "Nonprofit Organizations Becoming Business-Like",
+    "authors": [
+      "Florentine Maier",
+      "Micha\u00ebl Meyer",
+      "Martin A. Steinbereithner"
+    ],
+    "year": 2014,
+    "journal": "Nonprofit and Voluntary Sector Quarterly",
+    "doi_or_url": "https://doi.org/10.1177/0899764014561796",
+    "citation_count": 583,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2807891614",
+    "title": "Rethinking the sociology of stigma",
+    "authors": [
+      "Imogen Tyler",
+      "Tom Slater"
+    ],
+    "year": 2018,
+    "journal": "The Sociological Review",
+    "doi_or_url": "https://doi.org/10.1177/0038026118777425",
+    "citation_count": 580,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W4240794548",
+    "title": "American Association Of Clinical Endocrinologists And American College Of Endocrinology -Clinical Practice Guidelines For Developing A Diabetes Mellitus Comprehensive Care Plan \u2013 2015",
+    "authors": [
+      "Yehuda Handelsman",
+      "Zachary T. Bloomgarden",
+      "George Grunberger",
+      "Guillermo E. Umpierrez",
+      "Robert S. Zimmerman",
+      "Timothy S. Bailey",
+      "Lawrence Blonde",
+      "George A. Bray",
+      "A. Jay Cohen",
+      "Samuel Dagogo\u2010Jack",
+      "Jaime A. Davidson",
+      "Daniel Einhorn"
+    ],
+    "year": 2015,
+    "journal": "Endocrine Practice",
+    "doi_or_url": "https://doi.org/10.4158/ep15672.glsuppl",
+    "citation_count": 567,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2923829929",
+    "title": "Treatment of Diabetes in Older Adults: An Endocrine Society* Clinical Practice Guideline",
+    "authors": [
+      "Derek LeRoith",
+      "Geert Jan Biessels",
+      "Susan S. Braithwaite",
+      "Felipe F. Casanueva",
+      "Boris Draznin",
+      "Jeffrey B. Halter",
+      "Irl B. Hirsch",
+      "Marie E. McDonnell",
+      "Mark E. Molitch",
+      "M. Hassan Murad",
+      "Alan J. Sinclair"
+    ],
+    "year": 2019,
+    "journal": "The Journal of Clinical Endocrinology & Metabolism",
+    "doi_or_url": "https://doi.org/10.1210/jc.2019-00198",
+    "citation_count": 566,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W2109217363",
+    "title": "Artifacts and cultures-of-use in intercultural communication",
+    "authors": [
+      "Steven L. Thorne"
+    ],
+    "year": 2003,
+    "journal": "Language learning & technology",
+    "doi_or_url": "https://doi.org/10.64152/10125/25200",
+    "citation_count": 566,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  },
+  {
+    "id": "W1987320553",
+    "title": "\u2018Cultivating health\u2019: therapeutic landscapes and older people in northern England",
+    "authors": [
+      "Christine Milligan",
+      "Anthony C. Gatrell",
+      "Amanda Bingley"
+    ],
+    "year": 2003,
+    "journal": "Social Science & Medicine",
+    "doi_or_url": "https://doi.org/10.1016/s0277-9536(03)00397-6",
+    "citation_count": 564,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": [
+      "task_workflow",
+      "timing_parameters"
+    ],
+    "parameter_bindings": {},
+    "notes": ""
+  }
+]

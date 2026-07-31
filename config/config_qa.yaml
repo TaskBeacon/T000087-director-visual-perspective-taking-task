@@ -1,0 +1,267 @@
+subinfo_fields:
+  - name: subject_id
+    type: int
+    constraints: {min: 101, max: 999, digits: 3}
+subinfo_mapping:
+  subject_id: Participant ID
+  Participant Information: Participant Information
+  registration_failed: Registration failed
+  registration_successful: Registration successful
+  invalid_input: "Invalid value for {field}"
+
+window:
+  size: [1280, 800]
+  units: deg
+  screen: 0
+  bg_color: white
+  fullscreen: false
+  monitor_width_cm: 35.5
+  monitor_distance_cm: 57
+
+task:
+  task_name: Director Visual Perspective-Taking Task
+  save_path: ./outputs/qa
+  language: English
+  voice_name: Microsoft David Desktop
+  voice_enabled: false
+  total_blocks: 2
+  total_trials: 8
+  trial_per_block: 4
+  trials_per_context: 4
+  delta: 0.0
+  conditions: [critical_ball_small, control_ball_small, critical_triangle_top, control_triangle_top]
+  condition_weights: null
+  practice_conditions: [control_ball_small, critical_ball_small]
+  context_order: [director, rule]
+  key_list: [space]
+  seed_mode: same_within_sub
+  overall_seed: 87087
+  response_mode: pointer_sequence
+  phase_order: [instruction, block_instruction, grid_study, spoken_instruction, object_selection, practice_feedback, iti, block_break, good_bye]
+  scene_specs:
+    ball_small:
+      instruction: Move the small blue ball one slot down.
+      audio_id: audio_ball_small
+      target: {id: ball_small_target, kind: circle, cell: 5, size: 1.05, color: "#2563EB"}
+      comparison: {id: ball_small_large, kind: circle, cell: 12, size: 1.48, color: "#2563EB"}
+      competitor: {id: ball_small_privileged, kind: circle, cell: 3, size: 0.66, color: "#2563EB"}
+      control: {id: ball_small_control, kind: diamond, cell: 3, size: 1.00, color: "#9333EA"}
+      destination_cell: 9
+      occluded_cells: [0, 3, 6, 11, 14]
+      fillers:
+        - {id: ball_small_f1, kind: rect, cell: 0, size: 0.90, color: "#F97316"}
+        - {id: ball_small_f2, kind: triangle, cell: 2, size: 0.95, color: "#16A34A"}
+        - {id: ball_small_f3, kind: star, cell: 6, size: 0.98, color: "#EAB308"}
+        - {id: ball_small_f4, kind: diamond, cell: 11, size: 0.95, color: "#DB2777"}
+        - {id: ball_small_f5, kind: rect, cell: 14, size: 1.18, color: "#0F766E"}
+    ball_large:
+      instruction: Move the large red ball one slot left.
+      audio_id: audio_ball_large
+      target: {id: ball_large_target, kind: circle, cell: 10, size: 1.08, color: "#DC2626"}
+      comparison: {id: ball_large_small, kind: circle, cell: 1, size: 0.68, color: "#DC2626"}
+      competitor: {id: ball_large_privileged, kind: circle, cell: 15, size: 1.50, color: "#DC2626"}
+      control: {id: ball_large_control, kind: triangle, cell: 15, size: 1.02, color: "#16A34A"}
+      destination_cell: 9
+      occluded_cells: [0, 5, 8, 13, 15]
+      fillers:
+        - {id: ball_large_f1, kind: rect, cell: 0, size: 0.88, color: "#2563EB"}
+        - {id: ball_large_f2, kind: diamond, cell: 3, size: 0.95, color: "#9333EA"}
+        - {id: ball_large_f3, kind: star, cell: 5, size: 0.95, color: "#EAB308"}
+        - {id: ball_large_f4, kind: triangle, cell: 8, size: 0.90, color: "#0F766E"}
+        - {id: ball_large_f5, kind: rect, cell: 13, size: 1.15, color: "#F97316"}
+    block_small:
+      instruction: Move the small orange block one slot up.
+      audio_id: audio_block_small
+      target: {id: block_small_target, kind: rect, cell: 6, size: 1.02, color: "#F97316"}
+      comparison: {id: block_small_large, kind: rect, cell: 11, size: 1.48, color: "#F97316"}
+      competitor: {id: block_small_privileged, kind: rect, cell: 12, size: 0.64, color: "#F97316"}
+      control: {id: block_small_control, kind: star, cell: 12, size: 0.98, color: "#EAB308"}
+      destination_cell: 2
+      occluded_cells: [0, 4, 9, 12, 15]
+      fillers:
+        - {id: block_small_f1, kind: circle, cell: 0, size: 0.88, color: "#2563EB"}
+        - {id: block_small_f2, kind: triangle, cell: 4, size: 0.95, color: "#16A34A"}
+        - {id: block_small_f3, kind: diamond, cell: 7, size: 0.94, color: "#9333EA"}
+        - {id: block_small_f4, kind: star, cell: 9, size: 0.92, color: "#DB2777"}
+        - {id: block_small_f5, kind: circle, cell: 15, size: 1.08, color: "#0F766E"}
+    block_large:
+      instruction: Move the large green block one slot right.
+      audio_id: audio_block_large
+      target: {id: block_large_target, kind: rect, cell: 9, size: 1.08, color: "#16A34A"}
+      comparison: {id: block_large_small, kind: rect, cell: 15, size: 0.66, color: "#16A34A"}
+      competitor: {id: block_large_privileged, kind: rect, cell: 0, size: 1.50, color: "#16A34A"}
+      control: {id: block_large_control, kind: circle, cell: 0, size: 1.00, color: "#2563EB"}
+      destination_cell: 10
+      occluded_cells: [0, 2, 4, 7, 13]
+      fillers:
+        - {id: block_large_f1, kind: star, cell: 2, size: 0.92, color: "#EAB308"}
+        - {id: block_large_f2, kind: circle, cell: 4, size: 0.86, color: "#DC2626"}
+        - {id: block_large_f3, kind: diamond, cell: 7, size: 0.96, color: "#9333EA"}
+        - {id: block_large_f4, kind: triangle, cell: 11, size: 0.94, color: "#0F766E"}
+        - {id: block_large_f5, kind: circle, cell: 13, size: 1.10, color: "#DB2777"}
+    triangle_top:
+      instruction: Move the top yellow triangle one slot right.
+      audio_id: audio_triangle_top
+      target: {id: triangle_top_target, kind: triangle, cell: 5, size: 1.08, color: "#EAB308"}
+      comparison: {id: triangle_top_bottom, kind: triangle, cell: 12, size: 1.08, color: "#EAB308"}
+      competitor: {id: triangle_top_privileged, kind: triangle, cell: 3, size: 1.08, color: "#EAB308"}
+      control: {id: triangle_top_control, kind: circle, cell: 3, size: 0.92, color: "#2563EB"}
+      destination_cell: 6
+      occluded_cells: [0, 3, 7, 9, 14]
+      fillers:
+        - {id: triangle_top_f1, kind: rect, cell: 0, size: 0.88, color: "#F97316"}
+        - {id: triangle_top_f2, kind: circle, cell: 2, size: 0.90, color: "#DC2626"}
+        - {id: triangle_top_f3, kind: star, cell: 7, size: 0.92, color: "#DB2777"}
+        - {id: triangle_top_f4, kind: diamond, cell: 9, size: 0.94, color: "#9333EA"}
+        - {id: triangle_top_f5, kind: rect, cell: 14, size: 1.12, color: "#0F766E"}
+    triangle_bottom:
+      instruction: Move the bottom purple triangle one slot up.
+      audio_id: audio_triangle_bottom
+      target: {id: triangle_bottom_target, kind: triangle, cell: 10, size: 1.08, color: "#9333EA"}
+      comparison: {id: triangle_bottom_top, kind: triangle, cell: 3, size: 1.08, color: "#9333EA"}
+      competitor: {id: triangle_bottom_privileged, kind: triangle, cell: 12, size: 1.08, color: "#9333EA"}
+      control: {id: triangle_bottom_control, kind: star, cell: 12, size: 0.94, color: "#EAB308"}
+      destination_cell: 6
+      occluded_cells: [0, 5, 11, 12, 14]
+      fillers:
+        - {id: triangle_bottom_f1, kind: circle, cell: 0, size: 0.88, color: "#2563EB"}
+        - {id: triangle_bottom_f2, kind: rect, cell: 5, size: 0.92, color: "#F97316"}
+        - {id: triangle_bottom_f3, kind: diamond, cell: 8, size: 0.96, color: "#DB2777"}
+        - {id: triangle_bottom_f4, kind: circle, cell: 11, size: 1.02, color: "#16A34A"}
+        - {id: triangle_bottom_f5, kind: rect, cell: 14, size: 1.10, color: "#0F766E"}
+    star_top:
+      instruction: Move the top pink star one slot left.
+      audio_id: audio_star_top
+      target: {id: star_top_target, kind: star, cell: 7, size: 1.10, color: "#DB2777"}
+      comparison: {id: star_top_bottom, kind: star, cell: 13, size: 1.10, color: "#DB2777"}
+      competitor: {id: star_top_privileged, kind: star, cell: 0, size: 1.10, color: "#DB2777"}
+      control: {id: star_top_control, kind: diamond, cell: 0, size: 0.94, color: "#9333EA"}
+      destination_cell: 6
+      occluded_cells: [0, 2, 4, 10, 15]
+      fillers:
+        - {id: star_top_f1, kind: circle, cell: 2, size: 0.88, color: "#2563EB"}
+        - {id: star_top_f2, kind: triangle, cell: 4, size: 0.92, color: "#EAB308"}
+        - {id: star_top_f3, kind: rect, cell: 8, size: 0.94, color: "#F97316"}
+        - {id: star_top_f4, kind: circle, cell: 10, size: 1.04, color: "#16A34A"}
+        - {id: star_top_f5, kind: diamond, cell: 15, size: 1.08, color: "#0F766E"}
+    star_bottom:
+      instruction: Move the bottom teal star one slot right.
+      audio_id: audio_star_bottom
+      target: {id: star_bottom_target, kind: star, cell: 8, size: 1.10, color: "#0F766E"}
+      comparison: {id: star_bottom_top, kind: star, cell: 2, size: 1.10, color: "#0F766E"}
+      competitor: {id: star_bottom_privileged, kind: star, cell: 15, size: 1.10, color: "#0F766E"}
+      control: {id: star_bottom_control, kind: rect, cell: 15, size: 0.94, color: "#F97316"}
+      destination_cell: 9
+      occluded_cells: [0, 5, 7, 13, 15]
+      fillers:
+        - {id: star_bottom_f1, kind: circle, cell: 0, size: 0.88, color: "#2563EB"}
+        - {id: star_bottom_f2, kind: triangle, cell: 5, size: 0.92, color: "#EAB308"}
+        - {id: star_bottom_f3, kind: diamond, cell: 7, size: 0.94, color: "#9333EA"}
+        - {id: star_bottom_f4, kind: circle, cell: 10, size: 1.02, color: "#DC2626"}
+        - {id: star_bottom_f5, kind: rect, cell: 13, size: 1.08, color: "#16A34A"}
+
+timing:
+  grid_study_duration: 5.0
+  instruction_duration: 2.8
+  selection_timeout: 5.0
+  feedback_duration: 0.75
+  iti_duration: 0.5
+
+stimuli:
+  instruction_general:
+    type: text
+    font: Arial
+    text: |
+      You will follow short instructions about objects in a 4 x 4 shelf.
+
+      First click the named object. Then click the destination slot.
+      Gray-backed slots contain objects that must sometimes be ignored.
+
+      You will complete a DIRECTOR section and a RULE section.
+      Press SPACE to begin practice.
+    color: black
+    height: 0.60
+    wrapWidth: 24
+    pos: [0, 0]
+  director_block_instruction:
+    type: text
+    font: Arial
+    text: |
+      DIRECTOR SECTION
+
+      The director cannot see and does not know the objects in gray-backed slots.
+      Interpret every instruction from the director's point of view.
+
+      Press SPACE to continue.
+    color: black
+    height: 0.62
+    wrapWidth: 23
+    pos: [0, 0]
+  rule_block_instruction:
+    type: text
+    font: Arial
+    text: |
+      RULE SECTION
+
+      There is no director. The spoken instructions never refer to objects in gray-backed slots.
+      Ignore those objects when choosing a referent.
+
+      Press SPACE to continue.
+    color: black
+    height: 0.62
+    wrapWidth: 23
+    pos: [0, 0]
+  instruction_line: {type: text, font: Arial, text: "{instruction}", color: black, height: 0.52, wrapWidth: 19, pos: [0, 6.25]}
+  director_caption: {type: text, font: Arial, text: "DIRECTOR\nsees white cells", color: "#1F2937", height: 0.42, wrapWidth: 4.0, pos: [8.0, -1.8]}
+  rule_caption: {type: text, font: Arial, text: "RULE\nignore gray cells", color: "#1F2937", height: 0.42, wrapWidth: 4.0, pos: [8.0, 0.0]}
+  listening_indicator: {type: text, font: Arial, text: "Listen...", color: "#1D4ED8", height: 0.50, pos: [0, 6.25]}
+  feedback_correct: {type: text, font: Arial, text: Correct, color: "#15803D", height: 0.82, pos: [8.0, 3.5]}
+  feedback_incorrect: {type: text, font: Arial, text: Incorrect, color: "#B91C1C", height: 0.82, pos: [8.0, 3.5]}
+  block_break: {type: text, font: Arial, text: "Section complete\n\nAccuracy: {accuracy:.1%}\nPrivileged-object errors: {privileged_errors}\n\nUse SPACE to enter the next perspective section.", color: black, height: 0.62, wrapWidth: 20, pos: [0, 0]}
+  good_bye: {type: text, font: Arial, text: "Task complete\n\nOverall accuracy: {accuracy:.1%}\nDirector critical accuracy: {director_critical_accuracy:.1%}\nRule critical accuracy: {rule_critical_accuracy:.1%}\nPrivileged-object errors: {privileged_errors}\nTimeouts: {timeouts}\n\nPress SPACE to exit.", color: black, height: 0.60, wrapWidth: 22, pos: [0, 0]}
+  fixation: {type: text, font: Arial, text: "+", color: black, height: 0.65, pos: [0, 0]}
+  audio_ball_small: {type: sound, file: assets/audio/ball_small.wav}
+  audio_ball_large: {type: sound, file: assets/audio/ball_large.wav}
+  audio_block_small: {type: sound, file: assets/audio/block_small.wav}
+  audio_block_large: {type: sound, file: assets/audio/block_large.wav}
+  audio_triangle_top: {type: sound, file: assets/audio/triangle_top.wav}
+  audio_triangle_bottom: {type: sound, file: assets/audio/triangle_bottom.wav}
+  audio_star_top: {type: sound, file: assets/audio/star_top.wav}
+  audio_star_bottom: {type: sound, file: assets/audio/star_bottom.wav}
+
+triggers:
+  map:
+    experiment_start: 1
+    block_start: 10
+    block_end: 19
+    study_director: 20
+    study_rule: 21
+    instruction_director_critical: 30
+    instruction_director_control: 31
+    instruction_rule_critical: 32
+    instruction_rule_control: 33
+    selection_onset: 40
+    pointer_select: 41
+    selection_complete: 42
+    selection_timeout: 43
+    feedback_correct: 50
+    feedback_incorrect: 51
+    iti: 60
+    experiment_end: 99
+  driver: {type: serial_url, url: "loop://", baudrate: 115200, timeout: 1}
+  policy: {strict: false}
+  timing: {post_delay_s: 0.001}
+
+qa:
+  output_dir: outputs/qa
+  enable_scaling: true
+  timing_scale: 0.05
+  min_frames: 1
+  strict: false
+  max_wait_s: 30.0
+  acceptance_criteria:
+    required_columns: [trial_id, block_id, condition, context, competitor_status, target_id, destination_id, selected_sequence, object_correct, destination_correct, privileged_error, timed_out, correct, outcome]
+    triggers_required: true
+responder:
+  type: responders.task_sampler:TaskSamplerResponder
+  kwargs: {error_rate: 0.15, timeout_rate: 0.0, first_click_rt_s: 0.03, move_click_rt_s: 0.06}

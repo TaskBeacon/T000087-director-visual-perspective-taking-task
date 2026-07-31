@@ -1,0 +1,58 @@
+[
+  {
+    "id": "W2114366548",
+    "title": "Taking Perspective in Conversation: The Role of Mutual Knowledge in Comprehension",
+    "authors": ["Boaz Keysar", "Dale J. Barr", "Jennifer A. Balin", "Jason S. Brauner"],
+    "year": 2000,
+    "journal": "Psychological Science",
+    "doi_or_url": "https://doi.org/10.1111/1467-9280.00211",
+    "citation_count": 887,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": ["canonical_director_task", "grid_layout", "critical_control_logic", "perspective_instruction"],
+    "parameter_bindings": {
+      "grid_size": "4x4",
+      "critical_control_pairing": "6 critical and 6 matched control arrays in Experiment 1",
+      "stimulus_relation": "relative size or vertical position"
+    },
+    "notes": "A freely readable author-hosted full-text copy is available at https://www.columbia.edu/~rmk7/HC/HC_Readings/Keysar.pdf. Citation count checked against OpenAlex on 2026-08-01."
+  },
+  {
+    "id": "W2153515476",
+    "title": "Why are there limits on theory of mind use? Evidence from adults' ability to follow instructions from an ignorant speaker",
+    "authors": ["Ian A. Apperly", "Daniel J. Carroll", "Dana Samson", "Glyn W. Humphreys", "Adam Qureshi", "Graham Moffitt"],
+    "year": 2010,
+    "journal": "Quarterly Journal of Experimental Psychology",
+    "doi_or_url": "https://doi.org/10.1080/17470210903281582",
+    "citation_count": 149,
+    "is_high_impact": false,
+    "open_access": true,
+    "used_for": ["computerized_implementation", "director_rule_control", "study_timing", "mouse_response", "instruction_audio"],
+    "parameter_bindings": {
+      "grid_size": "4x4",
+      "occluded_slots": 5,
+      "objects_per_grid": 8,
+      "grid_study_ms": 5000,
+      "instruction_interval_ms": 5000
+    },
+    "notes": "Full text is publicly readable through the Oxford University Research Archive record and an indexed PDF copy. Citation count checked against OpenAlex on 2026-08-01."
+  },
+  {
+    "id": "W2100390828",
+    "title": "Taking perspective into account in a communicative task",
+    "authors": ["Iroise Dumontheil", "O. Kuster", "Ian A. Apperly", "Sarah-Jayne Blakemore"],
+    "year": 2010,
+    "journal": "NeuroImage",
+    "doi_or_url": "https://doi.org/10.1016/j.neuroimage.2010.05.056",
+    "citation_count": 112,
+    "is_high_impact": true,
+    "open_access": true,
+    "used_for": ["director_present_absent_factor", "object_competition_factor", "computerized_shelf_task"],
+    "parameter_bindings": {
+      "design": "2x2 Director by Object",
+      "objects_per_configuration": 8,
+      "object_competition": "one-object versus three-object trials"
+    },
+    "notes": "A freely readable author copy is indexed from the UCL research site; bibliographic metadata is also available through the University of Birmingham repository. Citation count checked against OpenAlex on 2026-08-01."
+  }
+]
