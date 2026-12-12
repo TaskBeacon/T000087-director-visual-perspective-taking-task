@@ -4,7 +4,7 @@
 |---|---|
 | Name | Director Visual Perspective-Taking Task |
 | Version | `0.1.0` |
-| Date Updated | 2026-08-01 |
+| Date Updated | 2026-12-13 |
 | PsyFlow Version | Current local runtime |
 | PsychoPy Version | Current local runtime |
 | Modality | Behavioral |
@@ -40,7 +40,7 @@ response time, and privileged-object errors.
 | Phase | Duration | Participant-visible event | Response |
 |---|---:|---|---|
 | Grid study | 5.0 s | 4 x 4 shelf, eight objects, five gray-backed cells, and context cue | None |
-| Spoken instruction | 2.8 s | Same shelf plus a generated English movement instruction | None |
+| Spoken instruction | 3.6 s | Same shelf plus a generated English movement instruction | None |
 | Object and destination selection | 5.0 s maximum | Same shelf and compact instruction text | Click object, then destination slot |
 | Practice feedback | 0.75 s | Correct/incorrect message | None; practice only |
 | ITI | 0.5 s | Fixation cross | None |
@@ -80,12 +80,12 @@ width and a 57-cm viewing distance in the default profile.
 | Critical manipulation | Privileged same-category competitor versus unrelated matched control |
 | Context manipulation | Director Present versus no-director Rule Control |
 | Audio | Eight generated English WAV instructions in `assets/audio/` |
-| Study / instruction / response / ITI | 5.0 / 2.8 / 5.0 max / 0.5 s |
+| Study / instruction / response / ITI | 5.0 / 3.6 / 5.0 max / 0.5 s |
 
 ### d. Timing
 
 The study, spoken-instruction, pointer-response, optional practice-feedback,
-and ITI phases last 5.0 s, 2.8 s, up to 5.0 s, 0.75 s, and 0.5 s,
+and ITI phases last 5.0 s, 3.6 s, up to 5.0 s, 0.75 s, and 0.5 s,
 respectively.
 
 ### Triggers and outputs
@@ -130,3 +130,9 @@ computerized grid, gray-backed slots, recorded instructions, pointer response,
 (2010). The matched social/nonsocial action-selection rationale is supported by
 Dumontheil et al. (2010). See `references/` for the complete evidence mapping
 and documented adaptations.
+
+## Data and timing notes · 2026-12-13
+
+The two practice rows precede 32 scored rows. Use `is_practice` to separate them. Even numeric participant IDs start with Director and odd IDs start with Rule. The block scheduler uses 87087 plus the numeric ID, so order may differ from older exports. All eight existing English cues last at most 3.404 s. A 3.6 s instruction window leaves at least 0.196 s before selection. A single click preserves the selected object and first latency, with no completion latency. Privileged errors depend on the first selection even when the move times out.
+
+The object_selection phase uses the pointer_sequence stage prefix for per-stage data. The field object_selection_rt is the first-click latency. completion_rt is the second-click latency only for a completed move. Earlier browser exports can recover the first latency from response_times[0] when present.

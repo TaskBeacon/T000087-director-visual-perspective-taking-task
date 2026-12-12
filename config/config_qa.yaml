@@ -36,6 +36,8 @@ task:
   key_list: [space]
   seed_mode: same_within_sub
   overall_seed: 87087
+  input_mode: pointer
+  hide_cursor: false
   response_mode: pointer_sequence
   phase_order: [instruction, block_instruction, grid_study, spoken_instruction, object_selection, practice_feedback, iti, block_break, good_bye]
   scene_specs:
@@ -162,7 +164,7 @@ task:
 
 timing:
   grid_study_duration: 5.0
-  instruction_duration: 2.8
+  instruction_duration: 3.6
   selection_timeout: 5.0
   feedback_duration: 0.75
   iti_duration: 0.5
@@ -175,7 +177,8 @@ stimuli:
       You will follow short instructions about objects in a 4 x 4 shelf.
 
       First click the named object. Then click the destination slot.
-      Gray-backed slots contain objects that must sometimes be ignored.
+      In practice, the director cannot see objects in gray-backed slots.
+      Ignore them when choosing an object.
 
       You will complete a DIRECTOR section and a RULE section.
       Press SPACE to begin practice.
@@ -212,7 +215,7 @@ stimuli:
     wrapWidth: 23
     pos: [0, 0]
   instruction_line: {type: text, font: Arial, text: "{instruction}", color: black, height: 0.52, wrapWidth: 19, pos: [0, 6.25]}
-  director_caption: {type: text, font: Arial, text: "DIRECTOR\nsees white cells", color: "#1F2937", height: 0.42, wrapWidth: 4.0, pos: [8.0, -1.8]}
+  director_caption: {type: text, font: Arial, text: "DIRECTOR\nsees white cells", color: "#1F2937", height: 0.42, wrapWidth: 4.0, pos: [8.0, -2.5]}
   rule_caption: {type: text, font: Arial, text: "RULE\nignore gray cells", color: "#1F2937", height: 0.42, wrapWidth: 4.0, pos: [8.0, 0.0]}
   listening_indicator: {type: text, font: Arial, text: "Listen...", color: "#1D4ED8", height: 0.50, pos: [0, 6.25]}
   feedback_correct: {type: text, font: Arial, text: Correct, color: "#15803D", height: 0.82, pos: [8.0, 3.5]}

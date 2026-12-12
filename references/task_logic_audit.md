@@ -27,7 +27,7 @@ unrelated item.
 - Runtime resolution: `TaskSettings.resolve_condition_weights()` is used and returns equal/default weights.
 - Condition generation method: built-in `BlockUnit.generate_conditions(...)`; simple labels are sufficient.
 - Generated condition shape: scalar item label such as `critical_ball_small` or `control_ball_small`; block context is passed separately through `block_id`.
-- Runtime-generated trial values: none. Target, competitor, scene, instruction, and destination are resolved deterministically from config-defined `trial_specs`.
+- Runtime-generated trial values: none. Target, competitor, scene, instruction, and destination are resolved deterministically from config-defined `scene_specs`.
 
 Apperly et al. used a 4 x 4 grid, five occluded slots, eight cartoon items,
 5,000 ms of grid study, and prerecorded movement instructions. The present
@@ -140,3 +140,7 @@ audio assets without editing trial logic.
 - Decision: measure response latency from the opening of the pointer-selection window after the instruction recording.
   - Why inference was required: the current public PsyFlow pointer API owns pointer timing but does not start pointer capture concurrently with sound playback.
   - Citation-supported rationale: the preserved dependent measure is target-selection latency after the referential instruction becomes available; the adaptation is explicitly logged rather than presented as an exact onset-locked eye-tracking measure.
+
+## Data and timing notes · 2026-12-13
+
+The two practice rows precede 32 scored rows. Use `is_practice` to separate them. Even numeric participant IDs start with Director and odd IDs start with Rule. The block scheduler uses 87087 plus the numeric ID, so order may differ from older exports. All eight existing English cues last at most 3.404 s. A 3.6 s instruction window leaves at least 0.196 s before selection. A single click preserves the selected object and first latency, with no completion latency. Privileged errors depend on the first selection even when the move times out.

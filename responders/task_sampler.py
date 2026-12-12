@@ -22,7 +22,7 @@ class ScriptedResponder:
             return Action(key=None, rt_s=None)
         if observation.phase in {"instruction", "block_break", "good_bye"}:
             return Action(key="space", rt_s=0.05)
-        if observation.phase == "object_selection":
+        if observation.phase in {"object_selection", "pointer_sequence"}:
             expected = [str(value) for value in observation.task_factors.get("expected_sequence", [])]
             index = int(observation.task_factors.get("selection_index", 0))
             if index < len(expected):
@@ -55,7 +55,7 @@ class TaskSamplerResponder:
         keys = [str(value) for value in observation.valid_keys]
         if not keys:
             return Action(key=None, rt_s=None)
-        if observation.phase != "object_selection":
+        if observation.phase not in {"object_selection", "pointer_sequence"}:
             return Action(key="space" if "space" in keys else keys[0], rt_s=0.10)
 
         trial_key = str(observation.trial_id)

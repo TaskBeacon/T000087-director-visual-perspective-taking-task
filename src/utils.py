@@ -1,6 +1,5 @@
 from __future__ import annotations
 
-import hashlib
 import math
 from dataclasses import dataclass
 from typing import Any
@@ -72,8 +71,13 @@ def resolve_trial_plan(condition: str, settings: Any) -> TrialPlan:
     occupied = [int(obj["cell"]) for obj in objects]
     if len(set(occupied)) != 8:
         raise ValueError(f"Scene {item_id} contains overlapping object cells")
+    hidden = set(scene["occluded_cells"])
+    if (len(hidden) != 5 or occupied[2] not in hidden
+            or any(cell in hidden for cell in occupied[:2])
+            or scene["competitor"]["cell"] != scene["control"]["cell"]):
+        raise ValueError(f"Invalid shared or hidden referent in {item_id}")
     destination_cell = int(scene["destination_cell"])
-    if destination_cell in occupied:
+    if destination_cell in occupied or destination_cell in hidden:
         raise ValueError(f"Scene {item_id} destination cell must be empty")
     return TrialPlan(
         condition_id=label,
@@ -93,8 +97,8 @@ def context_order(subject_id: object, configured: list[str]) -> list[str]:
     order = [str(value) for value in configured]
     if len(order) != 2:
         return order
-    digest = hashlib.blake2b(str(subject_id).encode("utf-8"), digest_size=2).digest()
-    return order if int.from_bytes(digest, "big") % 2 == 0 else list(reversed(order))
+    digits = "".join(c for c in str(subject_id) if c.isdigit())
+    return order if int(digits or 0) % 2 == 0 else list(reversed(order))
 
 
 def _star_vertices(radius: float) -> list[tuple[float, float]]:

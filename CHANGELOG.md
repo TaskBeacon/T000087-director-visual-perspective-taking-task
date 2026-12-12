@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## Unreleased · 2026-12-13
+
+- Protect the longest spoken cue, explain the practice perspective and align participant counterbalancing.
+- Added regression tests, participant and mode identifiers, and consistent QA and simulation trace names.
+
 ## [0.1.0] - 2026-08-01
 
 ### Added

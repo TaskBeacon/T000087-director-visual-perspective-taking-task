@@ -61,6 +61,9 @@ def run_trial(
     make_unit = partial(StimUnit, win=win, kb=kb, runtime=trigger_runtime)
     data: dict[str, Any] = {
         "trial_id": trial_id,
+        "subject_id": settings.subject_id,
+        "run_mode": settings.run_mode,
+        "phase": "object_selection",
         "block_id": block_name,
         "block_idx": int(block_idx or 0),
         "condition": plan.condition_id,
@@ -93,7 +96,7 @@ def run_trial(
         onset_trigger=settings.triggers.get(f"study_{context}"),
     ).to_dict(data)
 
-    audio_scene = build_scene(win, stim_bank, plan, context, listening_visible=True)
+    audio_scene = build_scene(win, stim_bank, plan, context, listening_visible=bool(settings.voice_enabled))
     instruction_stimuli = list(audio_scene.stimuli)
     if bool(settings.voice_enabled):
         instruction_stimuli.append(stim_bank.get(plan.audio_id))
@@ -125,7 +128,7 @@ def run_trial(
 
     response_scene = build_scene(win, stim_bank, plan, context, instruction_visible=True)
     valid_targets = list(response_scene.targets)
-    selection = make_unit(unit_label="object_selection").add_stim(response_scene.stimuli)
+    selection = make_unit(unit_label="pointer_sequence").add_stim(response_scene.stimuli)
     _set_context(
         selection,
         trial_id=trial_id,
@@ -163,7 +166,7 @@ def run_trial(
         selected_destination_id=destination_id,
         response_times=list(selection.get_state("response_times", []) or []),
         object_selection_rt=selection.get_state("first_rt", None),
-        completion_rt=selection.get_state("rt", None),
+        completion_rt=selection.get_state("rt", None) if completed else None,
         object_correct=object_correct,
         destination_correct=destination_correct,
         privileged_error=privileged_error,

@@ -42,7 +42,7 @@ def run(options):
 
     with scope:
         if options.mode == "qa":
-            subject = {"subject_id": "qa087"}
+            subject = {"subject_id": "qa"}
         elif options.mode == "sim":
             subject = {"subject_id": str(context.session.participant_id or "sim087")}
         else:
@@ -50,13 +50,16 @@ def run(options):
 
         settings = TaskSettings.from_dict(config["task_config"])
         settings.add_subinfo(subject)
+        settings.run_mode = options.mode
+        # Preserve within-participant reproducibility across Python and browser runtimes.
+        suffix = "".join(c for c in str(subject["subject_id"]) if c.isdigit())
+        settings.set_block_seed(int(config["task_config"]["overall_seed"]) + int(suffix or 0))
         if output_dir is not None:
             settings.save_path = str(output_dir)
-        if options.mode == "qa" and output_dir is not None:
             output_dir.mkdir(parents=True, exist_ok=True)
-            settings.res_file = str(output_dir / "qa_trace.csv")
-            settings.log_file = str(output_dir / "qa_psychopy.log")
-            settings.json_file = str(output_dir / "qa_settings.json")
+            settings.res_file = str(output_dir / f"{options.mode}_trace.csv")
+            settings.log_file = str(output_dir / f"{options.mode}_psychopy.log")
+            settings.json_file = str(output_dir / f"{options.mode}_settings.json")
 
         settings.triggers = config["trigger_config"]
         triggers = (
